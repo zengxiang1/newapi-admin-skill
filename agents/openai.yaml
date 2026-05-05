@@ -1,0 +1,3 @@
+display_name: NewAPI Admin API
+short_description: Operate NewAPI management APIs safely with references and dry-run scripts.
+default_prompt: Use NewAPI management APIs to inspect administrator resources, summarize findings, and dry-run risky changes before applying them.

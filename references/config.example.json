@@ -1,0 +1,8 @@
+{
+  "baseUrl": "https://newapi.example.com",
+  "timeoutMs": 30000,
+  "auth": {
+    "type": "bearer",
+    "token": "placeholder-only-do-not-commit-real-token"
+  }
+}

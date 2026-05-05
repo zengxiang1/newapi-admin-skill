@@ -1,0 +1,1101 @@
+[
+  {
+    "key": "channel-batch",
+    "category": "channel-management",
+    "method": "POST",
+    "path": "/api/channel/batch",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-batch-post"
+  },
+  {
+    "key": "channel-batch-tag",
+    "category": "channel-management",
+    "method": "POST",
+    "path": "/api/channel/batch/tag",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-batch-tag-post"
+  },
+  {
+    "key": "channel-copy-id",
+    "category": "channel-management",
+    "method": "POST",
+    "path": "/api/channel/copy/{id}",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-copy-id-post"
+  },
+  {
+    "key": "channel-disabled",
+    "category": "channel-management",
+    "method": "DELETE",
+    "path": "/api/channel/disabled",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-disabled-delete"
+  },
+  {
+    "key": "channel-fetch-models-id",
+    "category": "channel-management",
+    "method": "GET",
+    "path": "/api/channel/fetch/models/{id}",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-fetch_models-id-get"
+  },
+  {
+    "key": "channel-fetch-models",
+    "category": "channel-management",
+    "method": "POST",
+    "path": "/api/channel/fetch/models",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-fetch_models-post"
+  },
+  {
+    "key": "channel-fix",
+    "category": "channel-management",
+    "method": "POST",
+    "path": "/api/channel/fix",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-fix-post"
+  },
+  {
+    "key": "channel",
+    "category": "channel-management",
+    "method": "GET",
+    "path": "/api/channel",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-get"
+  },
+  {
+    "key": "channel-id",
+    "category": "channel-management",
+    "method": "DELETE",
+    "path": "/api/channel/{id}",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-id-delete"
+  },
+  {
+    "key": "channel-id",
+    "category": "channel-management",
+    "method": "GET",
+    "path": "/api/channel/{id}",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-id-get"
+  },
+  {
+    "key": "channel-id-key",
+    "category": "channel-management",
+    "method": "POST",
+    "path": "/api/channel/{id}/key",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-id-key-post"
+  },
+  {
+    "key": "channel-models",
+    "category": "channel-management",
+    "method": "GET",
+    "path": "/api/channel/models",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-models-get"
+  },
+  {
+    "key": "channel-models-enabled",
+    "category": "channel-management",
+    "method": "GET",
+    "path": "/api/channel/models/enabled",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-models_enabled-get"
+  },
+  {
+    "key": "channel-multi-key-manage",
+    "category": "channel-management",
+    "method": "POST",
+    "path": "/api/channel/multi/key/manage",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-multi_key-manage-post"
+  },
+  {
+    "key": "channel",
+    "category": "channel-management",
+    "method": "POST",
+    "path": "/api/channel",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-post"
+  },
+  {
+    "key": "channel",
+    "category": "channel-management",
+    "method": "PUT",
+    "path": "/api/channel",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-put"
+  },
+  {
+    "key": "channel-search",
+    "category": "channel-management",
+    "method": "GET",
+    "path": "/api/channel/search",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-search-get"
+  },
+  {
+    "key": "channel-tag-disabled",
+    "category": "channel-management",
+    "method": "POST",
+    "path": "/api/channel/tag/disabled",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-tag-disabled-post"
+  },
+  {
+    "key": "channel-tag-enabled",
+    "category": "channel-management",
+    "method": "POST",
+    "path": "/api/channel/tag/enabled",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-tag-enabled-post"
+  },
+  {
+    "key": "channel-tag-models",
+    "category": "channel-management",
+    "method": "GET",
+    "path": "/api/channel/tag/models",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-tag-models-get"
+  },
+  {
+    "key": "channel-tag",
+    "category": "channel-management",
+    "method": "PUT",
+    "path": "/api/channel/tag",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-tag-put"
+  },
+  {
+    "key": "channel-test",
+    "category": "channel-management",
+    "method": "GET",
+    "path": "/api/channel/test",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-test-get"
+  },
+  {
+    "key": "channel-test-id",
+    "category": "channel-management",
+    "method": "GET",
+    "path": "/api/channel/test/{id}",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-test-id-get"
+  },
+  {
+    "key": "channel-update-balance",
+    "category": "channel-management",
+    "method": "GET",
+    "path": "/api/channel/update/balance",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-update_balance-get"
+  },
+  {
+    "key": "channel-update-balance-id",
+    "category": "channel-management",
+    "method": "GET",
+    "path": "/api/channel/update/balance/{id}",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/channel-management/channel-update_balance-id-get"
+  },
+  {
+    "key": "group",
+    "category": "groups",
+    "method": "GET",
+    "path": "/api/group",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/groups/group-get"
+  },
+  {
+    "key": "prefill-group",
+    "category": "groups",
+    "method": "GET",
+    "path": "/api/prefill/group",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/groups/prefill_group-get"
+  },
+  {
+    "key": "prefill-group-id",
+    "category": "groups",
+    "method": "DELETE",
+    "path": "/api/prefill/group/{id}",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/groups/prefill_group-id-delete"
+  },
+  {
+    "key": "prefill-group",
+    "category": "groups",
+    "method": "POST",
+    "path": "/api/prefill/group",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/groups/prefill_group-post"
+  },
+  {
+    "key": "prefill-group",
+    "category": "groups",
+    "method": "PUT",
+    "path": "/api/prefill/group",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/groups/prefill_group-put"
+  },
+  {
+    "key": "log",
+    "category": "logs",
+    "method": "DELETE",
+    "path": "/api/log",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/logs/log-delete"
+  },
+  {
+    "key": "log",
+    "category": "logs",
+    "method": "GET",
+    "path": "/api/log",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/logs/log-get"
+  },
+  {
+    "key": "log-search",
+    "category": "logs",
+    "method": "GET",
+    "path": "/api/log/search",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/logs/log-search-get"
+  },
+  {
+    "key": "log-self",
+    "category": "logs",
+    "method": "GET",
+    "path": "/api/log/self",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/logs/log-self-get"
+  },
+  {
+    "key": "log-self-search",
+    "category": "logs",
+    "method": "GET",
+    "path": "/api/log/self/search",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/logs/log-self-search-get"
+  },
+  {
+    "key": "log-self-stat",
+    "category": "logs",
+    "method": "GET",
+    "path": "/api/log/self/stat",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/logs/log-self-stat-get"
+  },
+  {
+    "key": "log-stat",
+    "category": "logs",
+    "method": "GET",
+    "path": "/api/log/stat",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/logs/log-stat-get"
+  },
+  {
+    "key": "log-token",
+    "category": "logs",
+    "method": "GET",
+    "path": "/api/log/token",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/logs/log-token-get"
+  },
+  {
+    "key": "models",
+    "category": "model-management",
+    "method": "GET",
+    "path": "/api/models",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/model-management/models-get"
+  },
+  {
+    "key": "models-id",
+    "category": "model-management",
+    "method": "DELETE",
+    "path": "/api/models/{id}",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/model-management/models-id-delete"
+  },
+  {
+    "key": "models-id",
+    "category": "model-management",
+    "method": "GET",
+    "path": "/api/models/{id}",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/model-management/models-id-get"
+  },
+  {
+    "key": "models-missing",
+    "category": "model-management",
+    "method": "GET",
+    "path": "/api/models/missing",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/model-management/models-missing-get"
+  },
+  {
+    "key": "models",
+    "category": "model-management",
+    "method": "POST",
+    "path": "/api/models",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/model-management/models-post"
+  },
+  {
+    "key": "models",
+    "category": "model-management",
+    "method": "PUT",
+    "path": "/api/models",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/model-management/models-put"
+  },
+  {
+    "key": "models-search",
+    "category": "model-management",
+    "method": "GET",
+    "path": "/api/models/search",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/model-management/models-search-get"
+  },
+  {
+    "key": "models-sync-upstream",
+    "category": "model-management",
+    "method": "POST",
+    "path": "/api/models/sync/upstream",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/model-management/models-sync_upstream-post"
+  },
+  {
+    "key": "models-sync-upstream-preview",
+    "category": "model-management",
+    "method": "GET",
+    "path": "/api/models/sync/upstream/preview",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/model-management/models-sync_upstream-preview-get"
+  },
+  {
+    "key": "oauth-discord",
+    "category": "oauth",
+    "method": "GET",
+    "path": "/api/oauth/discord",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/oauth/oauth-discord-get"
+  },
+  {
+    "key": "oauth-email-bind",
+    "category": "oauth",
+    "method": "GET",
+    "path": "/api/oauth/email/bind",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/oauth/oauth-email-bind-get"
+  },
+  {
+    "key": "oauth-github",
+    "category": "oauth",
+    "method": "GET",
+    "path": "/api/oauth/github",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/oauth/oauth-github-get"
+  },
+  {
+    "key": "oauth-linuxdo",
+    "category": "oauth",
+    "method": "GET",
+    "path": "/api/oauth/linuxdo",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/oauth/oauth-linuxdo-get"
+  },
+  {
+    "key": "oauth-oidc",
+    "category": "oauth",
+    "method": "GET",
+    "path": "/api/oauth/oidc",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/oauth/oauth-oidc-get"
+  },
+  {
+    "key": "oauth-state",
+    "category": "oauth",
+    "method": "GET",
+    "path": "/api/oauth/state",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/oauth/oauth-state-get"
+  },
+  {
+    "key": "oauth-telegram-bind",
+    "category": "oauth",
+    "method": "GET",
+    "path": "/api/oauth/telegram/bind",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/oauth/oauth-telegram-bind-get"
+  },
+  {
+    "key": "oauth-telegram-login",
+    "category": "oauth",
+    "method": "GET",
+    "path": "/api/oauth/telegram/login",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/oauth/oauth-telegram-login-get"
+  },
+  {
+    "key": "oauth-wechat-bind",
+    "category": "oauth",
+    "method": "GET",
+    "path": "/api/oauth/wechat/bind",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/oauth/oauth-wechat-bind-get"
+  },
+  {
+    "key": "oauth-wechat",
+    "category": "oauth",
+    "method": "GET",
+    "path": "/api/oauth/wechat",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/oauth/oauth-wechat-get"
+  },
+  {
+    "key": "creem-webhook",
+    "category": "payment",
+    "method": "POST",
+    "path": "/api/creem/webhook",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/payment/creem-webhook-post"
+  },
+  {
+    "key": "stripe-webhook",
+    "category": "payment",
+    "method": "POST",
+    "path": "/api/stripe/webhook",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/payment/stripe-webhook-post"
+  },
+  {
+    "key": "user-amount",
+    "category": "payment",
+    "method": "POST",
+    "path": "/api/user/amount",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/payment/user-amount-post"
+  },
+  {
+    "key": "user-creem-pay",
+    "category": "payment",
+    "method": "POST",
+    "path": "/api/user/creem/pay",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/payment/user-creem-pay-post"
+  },
+  {
+    "key": "user-epay-notify",
+    "category": "payment",
+    "method": "GET",
+    "path": "/api/user/epay/notify",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/payment/user-epay-notify-get"
+  },
+  {
+    "key": "user-pay",
+    "category": "payment",
+    "method": "POST",
+    "path": "/api/user/pay",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/payment/user-pay-post"
+  },
+  {
+    "key": "user-stripe-amount",
+    "category": "payment",
+    "method": "POST",
+    "path": "/api/user/stripe/amount",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/payment/user-stripe-amount-post"
+  },
+  {
+    "key": "user-stripe-pay",
+    "category": "payment",
+    "method": "POST",
+    "path": "/api/user/stripe/pay",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/payment/user-stripe-pay-post"
+  },
+  {
+    "key": "user-topup-info",
+    "category": "payment",
+    "method": "GET",
+    "path": "/api/user/topup/info",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/payment/user-topup-info-get"
+  },
+  {
+    "key": "user-topup-self",
+    "category": "payment",
+    "method": "GET",
+    "path": "/api/user/topup/self",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/payment/user-topup-self-get"
+  },
+  {
+    "key": "redemption",
+    "category": "redemption",
+    "method": "GET",
+    "path": "/api/redemption",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/redemption/redemption-get"
+  },
+  {
+    "key": "redemption-id",
+    "category": "redemption",
+    "method": "DELETE",
+    "path": "/api/redemption/{id}",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/redemption/redemption-id-delete"
+  },
+  {
+    "key": "redemption-id",
+    "category": "redemption",
+    "method": "GET",
+    "path": "/api/redemption/{id}",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/redemption/redemption-id-get"
+  },
+  {
+    "key": "redemption-invalid",
+    "category": "redemption",
+    "method": "DELETE",
+    "path": "/api/redemption/invalid",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/redemption/redemption-invalid-delete"
+  },
+  {
+    "key": "redemption",
+    "category": "redemption",
+    "method": "POST",
+    "path": "/api/redemption",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/redemption/redemption-post"
+  },
+  {
+    "key": "redemption",
+    "category": "redemption",
+    "method": "PUT",
+    "path": "/api/redemption",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/redemption/redemption-put"
+  },
+  {
+    "key": "redemption-search",
+    "category": "redemption",
+    "method": "GET",
+    "path": "/api/redemption/search",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/redemption/redemption-search-get"
+  },
+  {
+    "key": "verify",
+    "category": "security-verification",
+    "method": "POST",
+    "path": "/api/verify",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/security-verification/verify-post"
+  },
+  {
+    "key": "verify-status",
+    "category": "security-verification",
+    "method": "GET",
+    "path": "/api/verify/status",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/security-verification/verify-status-get"
+  },
+  {
+    "key": "data",
+    "category": "statistics",
+    "method": "GET",
+    "path": "/api/data",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/statistics/data-get"
+  },
+  {
+    "key": "data-self",
+    "category": "statistics",
+    "method": "GET",
+    "path": "/api/data/self",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/statistics/data-self-get"
+  },
+  {
+    "key": "option",
+    "category": "system-settings",
+    "method": "GET",
+    "path": "/api/option",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system-settings/option-get"
+  },
+  {
+    "key": "option-migrate-console-setting",
+    "category": "system-settings",
+    "method": "POST",
+    "path": "/api/option/migrate/console/setting",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system-settings/option-migrate_console_setting-post"
+  },
+  {
+    "key": "option",
+    "category": "system-settings",
+    "method": "PUT",
+    "path": "/api/option",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system-settings/option-put"
+  },
+  {
+    "key": "option-rest-model-ratio",
+    "category": "system-settings",
+    "method": "POST",
+    "path": "/api/option/rest/model/ratio",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system-settings/option-rest_model_ratio-post"
+  },
+  {
+    "key": "ratio-sync-channels",
+    "category": "system-settings",
+    "method": "GET",
+    "path": "/api/ratio/sync/channels",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system-settings/ratio_sync-channels-get"
+  },
+  {
+    "key": "ratio-sync-fetch",
+    "category": "system-settings",
+    "method": "POST",
+    "path": "/api/ratio/sync/fetch",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system-settings/ratio_sync-fetch-post"
+  },
+  {
+    "key": "about",
+    "category": "system",
+    "method": "GET",
+    "path": "/api/about",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system/about-get"
+  },
+  {
+    "key": "home-page-content",
+    "category": "system",
+    "method": "GET",
+    "path": "/api/home/page/content",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system/home_page_content-get"
+  },
+  {
+    "key": "models",
+    "category": "system",
+    "method": "GET",
+    "path": "/api/models",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system/models-get"
+  },
+  {
+    "key": "notice",
+    "category": "system",
+    "method": "GET",
+    "path": "/api/notice",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system/notice-get"
+  },
+  {
+    "key": "pricing",
+    "category": "system",
+    "method": "GET",
+    "path": "/api/pricing",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system/pricing-get"
+  },
+  {
+    "key": "privacy-policy",
+    "category": "system",
+    "method": "GET",
+    "path": "/api/privacy/policy",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system/privacy-policy-get"
+  },
+  {
+    "key": "ratio-config",
+    "category": "system",
+    "method": "GET",
+    "path": "/api/ratio/config",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system/ratio_config-get"
+  },
+  {
+    "key": "setup",
+    "category": "system",
+    "method": "GET",
+    "path": "/api/setup",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system/setup-get"
+  },
+  {
+    "key": "setup",
+    "category": "system",
+    "method": "POST",
+    "path": "/api/setup",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system/setup-post"
+  },
+  {
+    "key": "status",
+    "category": "system",
+    "method": "GET",
+    "path": "/api/status",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system/status-get"
+  },
+  {
+    "key": "status-test",
+    "category": "system",
+    "method": "GET",
+    "path": "/api/status/test",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system/status-test-get"
+  },
+  {
+    "key": "uptime-status",
+    "category": "system",
+    "method": "GET",
+    "path": "/api/uptime/status",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system/uptime-status-get"
+  },
+  {
+    "key": "user-agreement",
+    "category": "system",
+    "method": "GET",
+    "path": "/api/user/agreement",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/system/user-agreement-get"
+  },
+  {
+    "key": "mj",
+    "category": "tasks",
+    "method": "GET",
+    "path": "/api/mj",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/tasks/mj-get"
+  },
+  {
+    "key": "mj-self",
+    "category": "tasks",
+    "method": "GET",
+    "path": "/api/mj/self",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/tasks/mj-self-get"
+  },
+  {
+    "key": "task",
+    "category": "tasks",
+    "method": "GET",
+    "path": "/api/task",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/tasks/task-get"
+  },
+  {
+    "key": "task-self",
+    "category": "tasks",
+    "method": "GET",
+    "path": "/api/task/self",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/tasks/task-self-get"
+  },
+  {
+    "key": "token-batch",
+    "category": "token-management",
+    "method": "POST",
+    "path": "/api/token/batch",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/token-management/token-batch-post"
+  },
+  {
+    "key": "token",
+    "category": "token-management",
+    "method": "GET",
+    "path": "/api/token",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/token-management/token-get"
+  },
+  {
+    "key": "token-id",
+    "category": "token-management",
+    "method": "DELETE",
+    "path": "/api/token/{id}",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/token-management/token-id-delete"
+  },
+  {
+    "key": "token-id",
+    "category": "token-management",
+    "method": "GET",
+    "path": "/api/token/{id}",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/token-management/token-id-get"
+  },
+  {
+    "key": "token",
+    "category": "token-management",
+    "method": "POST",
+    "path": "/api/token",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/token-management/token-post"
+  },
+  {
+    "key": "token",
+    "category": "token-management",
+    "method": "PUT",
+    "path": "/api/token",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/token-management/token-put"
+  },
+  {
+    "key": "token-search",
+    "category": "token-management",
+    "method": "GET",
+    "path": "/api/token/search",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/token-management/token-search-get"
+  },
+  {
+    "key": "usage-token",
+    "category": "token-management",
+    "method": "GET",
+    "path": "/api/usage/token",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/token-management/usage-token-get"
+  },
+  {
+    "key": "user-2fa-backup-codes",
+    "category": "two-factor-auth",
+    "method": "POST",
+    "path": "/api/user/2fa/backup/codes",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/two-factor-auth/user-2fa-backup_codes-post"
+  },
+  {
+    "key": "user-2fa-disable",
+    "category": "two-factor-auth",
+    "method": "POST",
+    "path": "/api/user/2fa/disable",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/two-factor-auth/user-2fa-disable-post"
+  },
+  {
+    "key": "user-2fa-enable",
+    "category": "two-factor-auth",
+    "method": "POST",
+    "path": "/api/user/2fa/enable",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/two-factor-auth/user-2fa-enable-post"
+  },
+  {
+    "key": "user-2fa-setup",
+    "category": "two-factor-auth",
+    "method": "POST",
+    "path": "/api/user/2fa/setup",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/two-factor-auth/user-2fa-setup-post"
+  },
+  {
+    "key": "user-2fa-stats",
+    "category": "two-factor-auth",
+    "method": "GET",
+    "path": "/api/user/2fa/stats",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/two-factor-auth/user-2fa-stats-get"
+  },
+  {
+    "key": "user-2fa-status",
+    "category": "two-factor-auth",
+    "method": "GET",
+    "path": "/api/user/2fa/status",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/two-factor-auth/user-2fa-status-get"
+  },
+  {
+    "key": "reset-password",
+    "category": "user-auth",
+    "method": "GET",
+    "path": "/api/reset/password",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-auth/reset_password-get"
+  },
+  {
+    "key": "user-groups",
+    "category": "user-auth",
+    "method": "GET",
+    "path": "/api/user/groups",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-auth/user-groups-get"
+  },
+  {
+    "key": "user-login-2fa",
+    "category": "user-auth",
+    "method": "POST",
+    "path": "/api/user/login/2fa",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-auth/user-login-2fa-post"
+  },
+  {
+    "key": "user-login",
+    "category": "user-auth",
+    "method": "POST",
+    "path": "/api/user/login",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-auth/user-login-post"
+  },
+  {
+    "key": "user-logout",
+    "category": "user-auth",
+    "method": "GET",
+    "path": "/api/user/logout",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-auth/user-logout-get"
+  },
+  {
+    "key": "user-passkey-login-begin",
+    "category": "user-auth",
+    "method": "POST",
+    "path": "/api/user/passkey/login/begin",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-auth/user-passkey-login-begin-post"
+  },
+  {
+    "key": "user-passkey-login-finish",
+    "category": "user-auth",
+    "method": "POST",
+    "path": "/api/user/passkey/login/finish",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-auth/user-passkey-login-finish-post"
+  },
+  {
+    "key": "user-register",
+    "category": "user-auth",
+    "method": "POST",
+    "path": "/api/user/register",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-auth/user-register-post"
+  },
+  {
+    "key": "user-reset",
+    "category": "user-auth",
+    "method": "POST",
+    "path": "/api/user/reset",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-auth/user-reset-post"
+  },
+  {
+    "key": "verification",
+    "category": "user-auth",
+    "method": "GET",
+    "path": "/api/verification",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-auth/verification-get"
+  },
+  {
+    "key": "user-aff",
+    "category": "user-management",
+    "method": "GET",
+    "path": "/api/user/aff",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-aff-get"
+  },
+  {
+    "key": "user-aff-transfer",
+    "category": "user-management",
+    "method": "POST",
+    "path": "/api/user/aff/transfer",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-aff_transfer-post"
+  },
+  {
+    "key": "user",
+    "category": "user-management",
+    "method": "GET",
+    "path": "/api/user",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-get"
+  },
+  {
+    "key": "user-id-2fa",
+    "category": "user-management",
+    "method": "DELETE",
+    "path": "/api/user/{id}/2fa",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-id-2fa-delete"
+  },
+  {
+    "key": "user-id",
+    "category": "user-management",
+    "method": "DELETE",
+    "path": "/api/user/{id}",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-id-delete"
+  },
+  {
+    "key": "user-id",
+    "category": "user-management",
+    "method": "GET",
+    "path": "/api/user/{id}",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-id-get"
+  },
+  {
+    "key": "user-id-reset-passkey",
+    "category": "user-management",
+    "method": "DELETE",
+    "path": "/api/user/{id}/reset_passkey",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-id-reset_passkey-delete"
+  },
+  {
+    "key": "user-manage",
+    "category": "user-management",
+    "method": "POST",
+    "path": "/api/user/manage",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-manage-post"
+  },
+  {
+    "key": "user-models",
+    "category": "user-management",
+    "method": "GET",
+    "path": "/api/user/models",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-models-get"
+  },
+  {
+    "key": "user-passkey",
+    "category": "user-management",
+    "method": "DELETE",
+    "path": "/api/user/passkey",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-passkey-delete"
+  },
+  {
+    "key": "user-passkey",
+    "category": "user-management",
+    "method": "GET",
+    "path": "/api/user/passkey",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-passkey-get"
+  },
+  {
+    "key": "user-passkey-register-begin",
+    "category": "user-management",
+    "method": "POST",
+    "path": "/api/user/passkey/register/begin",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-passkey-register-begin-post"
+  },
+  {
+    "key": "user-passkey-register-finish",
+    "category": "user-management",
+    "method": "POST",
+    "path": "/api/user/passkey/register/finish",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-passkey-register-finish-post"
+  },
+  {
+    "key": "user-passkey-verify-begin",
+    "category": "user-management",
+    "method": "POST",
+    "path": "/api/user/passkey/verify/begin",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-passkey-verify-begin-post"
+  },
+  {
+    "key": "user-passkey-verify-finish",
+    "category": "user-management",
+    "method": "POST",
+    "path": "/api/user/passkey/verify/finish",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-passkey-verify-finish-post"
+  },
+  {
+    "key": "user",
+    "category": "user-management",
+    "method": "POST",
+    "path": "/api/user",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-post"
+  },
+  {
+    "key": "user",
+    "category": "user-management",
+    "method": "PUT",
+    "path": "/api/user",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-put"
+  },
+  {
+    "key": "user-search",
+    "category": "user-management",
+    "method": "GET",
+    "path": "/api/user/search",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-search-get"
+  },
+  {
+    "key": "user-self",
+    "category": "user-management",
+    "method": "DELETE",
+    "path": "/api/user/self",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-self-delete"
+  },
+  {
+    "key": "user-self",
+    "category": "user-management",
+    "method": "GET",
+    "path": "/api/user/self",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-self-get"
+  },
+  {
+    "key": "user-self-groups",
+    "category": "user-management",
+    "method": "GET",
+    "path": "/api/user/self/groups",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-self-groups-get"
+  },
+  {
+    "key": "user-self",
+    "category": "user-management",
+    "method": "PUT",
+    "path": "/api/user/self",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-self-put"
+  },
+  {
+    "key": "user-setting",
+    "category": "user-management",
+    "method": "PUT",
+    "path": "/api/user/setting",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-setting-put"
+  },
+  {
+    "key": "user-token",
+    "category": "user-management",
+    "method": "GET",
+    "path": "/api/user/token",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-token-get"
+  },
+  {
+    "key": "user-topup-complete",
+    "category": "user-management",
+    "method": "POST",
+    "path": "/api/user/topup/complete",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-topup-complete-post"
+  },
+  {
+    "key": "user-topup",
+    "category": "user-management",
+    "method": "GET",
+    "path": "/api/user/topup",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/user-management/user-topup-get"
+  },
+  {
+    "key": "vendors",
+    "category": "vendors",
+    "method": "GET",
+    "path": "/api/vendors",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/vendors/vendors-get"
+  },
+  {
+    "key": "vendors-id",
+    "category": "vendors",
+    "method": "DELETE",
+    "path": "/api/vendors/{id}",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/vendors/vendors-id-delete"
+  },
+  {
+    "key": "vendors-id",
+    "category": "vendors",
+    "method": "GET",
+    "path": "/api/vendors/{id}",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/vendors/vendors-id-get"
+  },
+  {
+    "key": "vendors",
+    "category": "vendors",
+    "method": "POST",
+    "path": "/api/vendors",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/vendors/vendors-post"
+  },
+  {
+    "key": "vendors",
+    "category": "vendors",
+    "method": "PUT",
+    "path": "/api/vendors",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/vendors/vendors-put"
+  },
+  {
+    "key": "vendors-search",
+    "category": "vendors",
+    "method": "GET",
+    "path": "/api/vendors/search",
+    "doc": "https://docs.newapi.pro/en/docs/api/management/vendors/vendors-search-get"
+  }
+]
