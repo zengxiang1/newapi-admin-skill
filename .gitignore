@@ -1,0 +1,21 @@
+# Local credentials and sessions
+.newapi-admin/
+config.local.json
+*.local.json
+session.local.json
+
+# Backups and exports may contain sensitive operational data
+*backup*.json
+*export*.json
+*.bak
+
+# Dependencies and local runtime files
+node_modules/
+.env
+.env.*
+!.env.example
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
